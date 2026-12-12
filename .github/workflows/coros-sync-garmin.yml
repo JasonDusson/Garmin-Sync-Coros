@@ -3,7 +3,7 @@ name: coros-sync-garmin
 on:
   workflow_dispatch:
   schedule:
-    - cron: '*/10 * * * '
+    - cron: '*/10 * * * *'
 env:
   GITHUB_NAME: JasonDusson
   GITHUB_EMAIL: ducj0829@hotmail.com
